@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1920 1080">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#1a1a2e" />
+      <stop offset="40%" stop-color="#0c0a09" />
+      <stop offset="100%" stop-color="#0c0a09" />
+    </radialGradient>
+    <radialGradient id="glow1" cx="30%" cy="50%" r="40%">
+      <stop offset="0%" stop-color="#ec4899" stop-opacity="0.15" />
+      <stop offset="100%" stop-color="#ec4899" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow2" cx="70%" cy="60%" r="35%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#06b6d4" stop-opacity="0" />
+    </radialGradient>
+    <filter id="noise">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="3" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="linear" slope="0.03"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1920" height="1080" fill="url(#bg)"/>
+  <rect width="1920" height="1080" fill="url(#glow1)"/>
+  <rect width="1920" height="1080" fill="url(#glow2)"/>
+  <g opacity="0.04">
+    <line x1="0" y1="0" x2="1920" y2="1080" stroke="#ec4899" stroke-width="0.5"/>
+    <line x1="0" y1="540" x2="1920" y2="540" stroke="#ec4899" stroke-width="0.3"/>
+    <line x1="960" y1="0" x2="960" y2="1080" stroke="#06b6d4" stroke-width="0.3"/>
+    <line x1="200" y1="0" x2="1720" y2="1080" stroke="#06b6d4" stroke-width="0.2"/>
+    <line x1="400" y1="1080" x2="1520" y2="0" stroke="#ec4899" stroke-width="0.2"/>
+  </g>
+  <g opacity="0.06">
+    <circle cx="480" cy="350" r="120" fill="none" stroke="#ec4899" stroke-width="0.5"/>
+    <circle cx="1440" cy="700" r="80" fill="none" stroke="#06b6d4" stroke-width="0.5"/>
+    <circle cx="960" cy="200" r="60" fill="none" stroke="#ec4899" stroke-width="0.3"/>
+    <rect x="150" y="720" width="200" height="200" rx="20" fill="none" stroke="#06b6d4" stroke-width="0.3" opacity="0.5"/>
+    <rect x="1570" y="250" width="160" height="160" rx="20" fill="none" stroke="#ec4899" stroke-width="0.3" opacity="0.5"/>
+  </g>
+  <rect width="1920" height="1080" fill="url(#noise)" filter="url(#noise)"/>
+</svg>
